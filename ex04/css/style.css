@@ -1,0 +1,87 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Times New Roman", Times, serif;
+  background-color: #ffffff;
+  color: #222222;
+  padding: 24px 20px 40px;
+}
+
+.container {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+/* Tiêu đề 2 dòng: in hoa, căn giữa, màu #1565C0 */
+.tieude {
+  text-align: center;
+  color: #1565C0;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.tieude h1 {
+  font-size: 26px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  margin-bottom: 2px;
+}
+
+.tieude h2 {
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+/* Ảnh thành phố: căn giữa, rộng 100%, bo góc 8px dạng banner ngang */
+.anh {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+.anh{
+  width: 100%;
+  height: 270px;
+  display: block;
+  margin: 0 auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Đoạn văn bản */
+.noidung {
+  font-size: 16px;
+  line-height: 1.8;
+  text-align: justify;
+  margin-bottom: 16px;
+}
+
+/* Chữ cái đầu: drop cap màu đỏ #C62828, cao vừa khít 2 dòng */
+.noidung::first-letter {
+  float: left;
+  font-size: 48px;
+  line-height: 0.85;
+  font-weight: bold;
+  color: #C62828;
+  margin: 4px 10px 0 0;
+}
+
+/* Thanh tiêu đề phụ: nền #1565C0, chữ #FFFFFF, căn phải */
+.thanhphu {
+  clear: both;
+  background-color: #1565C0;
+  color: #FFFFFF;
+  text-align: right;
+  font-size: 14.5px;
+  padding: 6px 14px;
+  margin: 18px 0 16px;
+}
+
+/* Tên riêng in đậm */
+strong {
+  font-weight: bold;
+}
