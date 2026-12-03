@@ -1,0 +1,45 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px;
+    background-color: #f4f4f4;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.noidung {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 28px 32px;
+    background: linear-gradient(135deg, #c9a227, #a8861b);
+    color: #ffffff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+    overflow: hidden;
+}
+
+.tieude {
+    margin: 0 0 22px 0;
+    text-align: center;
+    font-size: 24px;
+    color: #ffffff;
+    text-shadow: 1px 2px 4px rgba(0, 0, 0, 0.45);
+}
+
+.anh {
+    float: right;
+    width: 240px;
+    max-width: 45%;
+    margin: 4px 0 12px 22px;
+    border: 3px solid rgba(255, 255, 255, 0.65);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.noidung p {
+    margin: 0 0 16px 0;
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 15px;
+    color: #ffffff;
+}
