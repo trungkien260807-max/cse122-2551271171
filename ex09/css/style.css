@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, "Times New Roman", sans-serif;
+    background-color: #E8EDF2;
+    margin: 0;
+    padding: 30px;
+}
+
+#card {
+    width: 850px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.25);
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    overflow: hidden;
+}
+
+#left {
+    background: linear-gradient(#1565C0, #0d3f7a);
+    color: #FFFFFF;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+#avatar {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto 15px;
+    background-color: #FFFFFF;
+    color: #1565C0;
+    border-radius: 50%;
+    font-size: 40px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#left h1 {
+    margin: 0 0 5px;
+    font-size: 1.4em;
+}
+
+.subtitle {
+    margin: 0 0 25px;
+    font-size: 0.85em;
+    opacity: 0.9;
+}
+
+.contact {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-align: left;
+    font-size: 0.9em;
+}
+
+.contact li {
+    margin-bottom: 10px;
+}
+
+#right {
+    padding: 25px 35px;
+}
+
+#right h2 {
+    color: #1565C0;
+    font-size: 1.05em;
+    border-bottom: 1px solid #1565C0;
+    padding-bottom: 4px;
+    margin: 20px 0 10px;
+}
+
+#right h2:first-child {
+    margin-top: 0;
+}
+
+#right p {
+    margin: 0;
+    color: #333333;
+}
+
+.skills {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skills li {
+    background-color: #e3f0ff;
+    color: #0d3f7a;
+    border-radius: 15px;
+    padding: 4px 14px;
+    font-size: 0.85em;
+}
+
+.links a {
+    color: #1565C0;
+}
