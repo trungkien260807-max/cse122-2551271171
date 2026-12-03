@@ -1,0 +1,82 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Nền trang: gradient #7ec8e3 -> #0a5c8a phủ toàn trang */
+body {
+  min-height: 100vh;
+  font-family: "Times New Roman", Times, serif;
+  background: linear-gradient(180deg, #7ec8e3, #0a5c8a);
+  padding: 24px 18px;
+  color: #222222;
+}
+
+/* Khung nội dung màu trắng ở giữa trang */
+.tieude {
+  max-width: 940px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 26px 36px 40px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+}
+
+/* Tiêu đề: chữ #0b3d5c, in đậm, căn giữa */
+h1 {
+  color: #0b3d5c;
+  font-weight: bold;
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 18px;
+}
+
+/* Khối mở đầu: nền #0b3d5c, chữ #FFFFFF, in nghiêng, bo góc */
+.intro {
+  background-color: #0b3d5c;
+  color: #FFFFFF;
+  font-style: italic;
+  border-radius: 6px;
+  padding: 15px 20px;
+  font-size: 16.5px;
+  line-height: 1.6;
+  margin-bottom: 26px;
+}
+
+/* Clearfix cho phần nội dung chứa ảnh float */
+.noidung {
+  overflow: hidden;
+}
+
+/* Ảnh minh hoạ: bo góc 8px, chèn nổi bên phải, cân chiều cao với 2 đoạn chữ */
+.noidung img {
+  float: right;
+  width: 35%;
+  height: 205px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin: 4px 0 10px 28px;
+}
+
+/* Đoạn thân: căn đều */
+.noidung p {
+  font-size: 16.5px;
+  line-height: 1.75;
+  text-align: justify;
+  margin-bottom: 20px;
+}
+
+.noidung p:last-child {
+  margin-bottom: 0;
+}
+
+/* Drop cap: màu #0b3d5c dùng p::first-letter */
+p::first-letter {
+  float: left;
+  font-size: 54px;
+  line-height: 0.8;
+  font-weight: bold;
+  color: #0b3d5c;
+  margin: 4px 10px 0 0;
+}
