@@ -1,0 +1,38 @@
+body {
+    font-family: "Times New Roman", Times, serif;
+}
+.khung-bai {
+    width: 520px;
+    max-width: 90%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #FFFDE7;
+    border: 1px solid #9E9E9E;
+    text-align: center;
+}
+.tieude {
+    color: #D40000;
+    background-color: #FFD9E6;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+    margin-top: 0;
+}
+.kho1,.kho2,.kho3 {
+    font-style: italic;
+    line-height: 1.7;
+    margin: 16px 0;
+}
+.kho1,.kho3 {
+    color: #0033CC;
+}
+.kho2 {
+    color: #D40000;
+}
+.dongngan {
+    width: 55%;
+    margin: 16px auto;
+    border: none;
+    height: 1px;
+    background-color: #0033CC;
+}
