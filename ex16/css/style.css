@@ -1,3 +1,9 @@
+:root {
+  --primary: #6d28d9;
+  --accent: #b91c1c;
+  --background: #f7f6fd;
+  --surface: #ede9fe;
+}
 * {
   box-sizing: border-box;
 }
@@ -20,17 +26,17 @@ button {
   border: none;
 }
 body {
-  background: #f7f6fd;
+  background: var(--background);
 }
 .ung-dung {
-  width: min(100%, 600px);
+  width: 100%;
   background: white;
   border-radius: 12px;
   overflow: hidden;
   box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
 }
 header {
-  background: #6d28d9;
+  background: var(--primary);
   color: white;
   padding: 18px 24px;
 }
@@ -46,7 +52,7 @@ p {
   display: flex;
   gap: 10px;
   padding: 18px 24px;
-  border-bottom: 1px solid #ede9fe;
+  border-bottom: 1px solid var(--surface);
 }
 input {
   flex: 1;
@@ -58,7 +64,7 @@ input {
 form button {
   padding: 0 22px;
   color: white;
-  background: #6d28d9;
+  background: var(--primary);
   border-radius: 8px;
 }
 ul {
@@ -70,7 +76,7 @@ li {
   display: flex;
   align-items: center;
   gap: 12px;
-  border-bottom: 1px dashed #ede9fe;
+  border-bottom: 1px dashed var(--surface);
   cursor: pointer;
 }
 .toggle {
@@ -93,7 +99,7 @@ li {
   color: #fff;
 }
 .done .o-kiem {
-  background: #6d28d9;
+  background: var(--primary);
 }
 .done .ten-viec {
   color: #9ca3af;
@@ -101,7 +107,7 @@ li {
 }
 .nut-xoa {
   background: #fde2e2;
-  color: #b91c1c;
+  color: var(--accent);
   border-radius: 6px;
   padding: 5px 12px;
 }
@@ -109,4 +115,21 @@ li {
   color: #475569;
   padding: 18px 24px;
   font-size: 14px;
+}
+main {
+  width: min(100%, 600px);
+  min-width: 0;
+}
+@media (max-width: 480px) {
+  .thanh-nhap,
+  header,
+  .chan-trang {
+    padding: 14px;
+  }
+  ul {
+    padding: 0 14px;
+  }
+  .toggle {
+    min-width: 0;
+  }
 }
