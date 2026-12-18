@@ -1,0 +1,113 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+body {
+  font-size: 16px;
+}
+.portal {
+  min-height: 100vh;
+  display: grid;
+  grid-template-areas: "banner banner banner" "menu main qc";
+  grid-template-columns: 200px minmax(0, 1fr) 170px;
+  grid-template-rows: auto 1fr;
+}
+header {
+  grid-area: banner;
+  background: #c62828 url("../images/banner.jpg") center top / 100% 900%
+    no-repeat;
+  background-blend-mode: multiply;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 22px;
+  color: white;
+}
+header img {
+  max-width: 96px;
+  max-height: 52px;
+}
+h1 {
+  font-size: 24px;
+  margin: 0;
+  text-shadow: 1px 2px 4px #580303;
+}
+nav {
+  grid-area: menu;
+  background: linear-gradient(#c62828, #8e0000);
+  padding-top: 10px;
+}
+a {
+  display: block;
+  text-decoration: none;
+  color: white;
+  padding: 13px 16px;
+  border-bottom: 1px solid #ffffff35;
+}
+a:hover,
+a:focus {
+  background: #850000;
+}
+main {
+  grid-area: main;
+  padding: 22px;
+}
+h2 {
+  margin: 0 0 14px;
+  color: #d00;
+}
+ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+  background: #ffe082;
+  padding: 13px 15px 13px 34px;
+  border-radius: 6px;
+}
+article {
+  border: 1px solid #ddd;
+  padding: 20px;
+  line-height: 1.5;
+  border-radius: 6px;
+}
+p {
+  text-align: center;
+}
+aside {
+  grid-area: qc;
+  padding: 16px 10px;
+}
+aside img {
+  width: 100%;
+  display: block;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+section:not(:first-child):not(:target),
+main:has(section:not(:first-child):target) #html {
+  display: none;
+}
+@media (max-width: 768px) {
+  .portal {
+    grid-template-columns: 1fr;
+    grid-template-areas: "banner" "menu" "main" "qc";
+    grid-template-rows: auto auto 1fr auto;
+  }
+  h1 {
+    font-size: 20px;
+  }
+  aside {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: flex-start;
+  }
+  aside img {
+    max-width: 45%;
+  }
+}
+
