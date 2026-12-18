@@ -1,0 +1,112 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+button,
+input {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+  border: none;
+}
+body {
+  background: #f7f6fd;
+}
+.ung-dung {
+  width: min(100%, 600px);
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+header {
+  background: #6d28d9;
+  color: white;
+  padding: 18px 24px;
+}
+h1 {
+  margin: 0;
+  font-size: 22px;
+}
+p {
+  font-size: 14px;
+  margin: 6px 0 0;
+}
+.thanh-nhap {
+  display: flex;
+  gap: 10px;
+  padding: 18px 24px;
+  border-bottom: 1px solid #ede9fe;
+}
+input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #ddd6fe;
+  border-radius: 8px;
+  padding: 12px;
+}
+form button {
+  padding: 0 22px;
+  color: white;
+  background: #6d28d9;
+  border-radius: 8px;
+}
+ul {
+  padding: 0 24px;
+  list-style: none;
+  margin: 8px 0;
+}
+li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px dashed #ede9fe;
+  cursor: pointer;
+}
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  background: none;
+  padding: 14px 0;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.o-kiem {
+  border: 1px solid #8b5cf6;
+  border-radius: 5px;
+  width: 21px;
+  flex: none;
+  height: 21px;
+  text-align: center;
+  color: #fff;
+}
+.done .o-kiem {
+  background: #6d28d9;
+}
+.done .ten-viec {
+  color: #9ca3af;
+  text-decoration: line-through;
+}
+.nut-xoa {
+  background: #fde2e2;
+  color: #b91c1c;
+  border-radius: 6px;
+  padding: 5px 12px;
+}
+.chan-trang {
+  color: #475569;
+  padding: 18px 24px;
+  font-size: 14px;
+}
