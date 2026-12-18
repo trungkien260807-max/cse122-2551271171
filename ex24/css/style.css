@@ -1,3 +1,9 @@
+:root {
+  --primary: #4f46e5;
+  --accent: #3730a3;
+  --background: #eef2ff;
+  --surface: #e2e8f0;
+}
 * {
   box-sizing: border-box;
 }
@@ -8,7 +14,7 @@ body {
 body {
   min-height: 100vh;
   color: #1e293b;
-  background: linear-gradient(#eef2ff, #f8fafc);
+  background: linear-gradient(var(--background), #f8fafc);
   text-align: center;
 }
 main {
@@ -35,22 +41,22 @@ header p {
   padding: 26px 22px 42px;
   border-radius: 14px;
   background: white;
-  border: 1px solid #e2e8f0;
+  border: 1px solid var(--surface);
   box-shadow: 0 10px 24px #0f172a12;
   transition:
     box-shadow 0.25s,
     transform 0.25s;
 }
 .plan.hot {
-  border: 2px solid #4f46e5;
+  border: 2px solid var(--primary);
   transform: translateY(-10px);
   box-shadow: 0 18px 38px rgba(79, 70, 229, 0.22);
 }
 .badge {
   align-self: center;
   padding: 5px 15px;
-  color: #4f46e5;
-  background: #eef2ff;
+  color: var(--primary);
+  background: var(--background);
   font-size: 12px;
   font-weight: 700;
   border-radius: 18px;
@@ -92,11 +98,11 @@ button {
 }
 .hot button,
 button:hover {
-  background: #4f46e5;
+  background: var(--primary);
   color: white;
 }
 .hot button:hover {
-  background: #3730a3;
+  background: var(--accent);
 }
 .plan:hover {
   box-shadow: 0 20px 40px #4f46e536;
@@ -108,5 +114,11 @@ button:hover {
   }
   .plan.hot {
     transform: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .plan,
+  button {
+    transition: none;
   }
 }
