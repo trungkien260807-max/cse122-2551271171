@@ -1,3 +1,8 @@
+:root {
+  --primary: #0f172a;
+  --accent: #52627a;
+  --background: #f8fafc;
+}
 * {
   box-sizing: border-box;
 }
@@ -6,8 +11,8 @@ body {
   font-family: Arial, sans-serif;
 }
 body {
-  background: #f8fafc;
-  color: #0f172a;
+  background: var(--background);
+  color: var(--primary);
 }
 main {
   max-width: 1040px;
@@ -23,7 +28,7 @@ h1 {
   margin: 0;
 }
 p {
-  color: #52627a;
+  color: var(--accent);
   font-size: 14px;
   margin: 6px 0;
 }
@@ -68,5 +73,10 @@ p {
 @media (max-width: 520px) {
   .gallery {
     grid-template-columns: 1fr;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .o-anh img {
+    transition: none;
   }
 }
