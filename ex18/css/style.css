@@ -1,3 +1,8 @@
+:root {
+  --primary: #e65100;
+  --accent: #2e7d32;
+  --background: #fffcf6;
+}
 * {
   box-sizing: border-box;
 }
@@ -9,7 +14,7 @@ body {
   font:
     18px/1.65 "Times New Roman",
     serif;
-  background: #fffcf6;
+  background: var(--background);
 }
 main {
   max-width: 940px;
@@ -17,7 +22,7 @@ main {
   padding: 30px 20px;
 }
 h1 {
-  color: #e65100;
+  color: var(--primary);
   font-size: 30px;
   line-height: 1.2;
   margin: 0 0 16px;
@@ -40,7 +45,7 @@ h1 span {
   font-size: 3rem;
   float: left;
   line-height: 0.95;
-  color: #e65100;
+  color: var(--primary);
   font-weight: bold;
   margin: 3px 6px 0 0;
 }
@@ -49,14 +54,14 @@ img {
   border-radius: 8px;
 }
 aside {
-  border: 2px solid #2e7d32;
+  border: 2px solid var(--accent);
   background: #f4fbf4;
   padding: 12px 20px;
   margin-top: 18px;
   border-radius: 8px;
 }
 h2 {
-  color: #2e7d32;
+  color: var(--accent);
   font-style: italic;
   font-size: 20px;
   margin: 0;
@@ -77,4 +82,7 @@ li {
   ul {
     columns: 1;
   }
+}
+img {
+  height: auto;
 }
