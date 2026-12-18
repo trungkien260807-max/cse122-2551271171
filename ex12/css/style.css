@@ -1,3 +1,7 @@
+:root {
+  --primary: #1565c0;
+  --accent: #c62828;
+}
 * {
   box-sizing: border-box;
 }
@@ -20,7 +24,7 @@ button {
   border: none;
 }
 body {
-  background: url("../images/nen.gif") repeat;
+  background: url("../images/Nen.gif") repeat;
   background-color: rgba(255, 255, 255, 0.62);
   background-blend-mode: screen;
 }
@@ -43,7 +47,7 @@ body {
 .ngay,
 .chao,
 #error {
-  color: #c62828;
+  color: var(--accent);
 }
 .nam {
   font-size: 14px;
@@ -51,7 +55,7 @@ body {
 .thang,
 .thu {
   font-size: 18px;
-  color: #1565c0;
+  color: var(--primary);
 }
 .ngay {
   font-size: 52px;
@@ -64,7 +68,7 @@ body {
   margin: 16px 0;
 }
 form {
-  border: 2px solid #1565c0;
+  border: 2px solid var(--primary);
   border-radius: 8px;
   display: flex;
   align-items: center;
@@ -95,4 +99,24 @@ button {
 }
 #error:empty {
   display: none;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (max-width: 460px) {
+  .khung-bai {
+    padding: 12px;
+  }
+  form {
+    padding: 10px;
+    column-gap: 10px;
+  }
+  button {
+    width: 100%;
+  }
 }

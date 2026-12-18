@@ -8,6 +8,7 @@
   </head>
   <body>
     <main class="khung-bai">
+      <h1 class="sr-only">Lịch vạn niên</h1>
       <div class="to-lich" id="ket-qua" aria-live="polite">
         <div class="nam"></div>
         <div class="thang"></div>
@@ -18,15 +19,15 @@
       <form id="form-lich">
         <label>
           Ngày
-          <input type="number" name="day" min="1" max="31" required />
+          <input type="number" name="day" min="1" max="31" required="" />
         </label>
         <label>
           Tháng
-          <input type="number" name="month" min="1" max="12" required />
+          <input type="number" name="month" min="1" max="12" required="" />
         </label>
         <label>
           Năm
-          <input type="number" name="year" min="1" max="9999" required />
+          <input type="number" name="year" min="1" max="9999" required="" />
         </label>
         <button>In lịch</button>
       </form>
