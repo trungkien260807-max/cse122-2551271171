@@ -94,3 +94,11 @@ footer {
   font-size: 14px;
   opacity: 0.85;
 }
+@media (max-width: 480px) {
+  h1 {
+    font-size: 20px;
+  }
+  article {
+    padding: 14px;
+  }
+}
