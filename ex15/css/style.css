@@ -1,0 +1,80 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+button,
+input {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+  border: none;
+}
+body {
+  background: #0b1120;
+}
+.may-tinh {
+  background: #111827;
+  width: min(100%, 320px);
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  padding: 16px;
+  min-width: 0;
+}
+.man-hinh {
+  background: #022c22;
+  color: #4ade80;
+  font-family: monospace;
+  text-align: right;
+  border-radius: 10px;
+  padding: 14px;
+  margin-bottom: 14px;
+  overflow-wrap: anywhere;
+}
+.phep-tinh {
+  min-height: 20px;
+  font-size: 14px;
+}
+.ket-qua {
+  font-size: 34px;
+  font-weight: bold;
+}
+.ban-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+button {
+  background: #25313f;
+  color: white;
+  font-size: 18px;
+  border-radius: 8px;
+  height: 46px;
+}
+button:hover {
+  filter: brightness(1.25);
+}
+button:active {
+  transform: scale(0.96);
+}
+.operator {
+  background: #0d6efd;
+}
+.clear {
+  background: #dc2626;
+}
+.equals {
+  background: #16a34a;
+}
+.zero {
+  grid-column: span 2;
+}
