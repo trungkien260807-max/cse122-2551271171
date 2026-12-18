@@ -1,3 +1,9 @@
+:root {
+  --primary: #0d6efd;
+  --accent: #ffc400;
+  --background: #101417;
+  --surface: #1c2226;
+}
 * {
   box-sizing: border-box;
 }
@@ -6,7 +12,7 @@ body {
   font-family: Arial, sans-serif;
 }
 body {
-  background: #101417;
+  background: var(--background);
   color: white;
 }
 svg {
@@ -18,7 +24,7 @@ main {
   padding: 24px 16px;
 }
 .khung-anh {
-  background: #1c2226;
+  background: var(--surface);
   border-radius: 12px;
   padding: 22px;
   max-width: 472px;
@@ -34,7 +40,7 @@ img {
 h1 {
   margin: 16px 0 0;
   font: italic 30px Arial;
-  background: linear-gradient(#fff7b3, #ffc400 55%, #aa6400);
+  background: linear-gradient(#fff7b3, var(--accent) 55%, #aa6400);
   background-clip: text;
   -webkit-background-clip: text;
   color: transparent;
@@ -66,8 +72,8 @@ span {
   transition: background 0.2s;
 }
 input:checked + span {
-  background: #0d6efd;
-  border-color: #0d6efd;
+  background: var(--primary);
+  border-color: var(--primary);
 }
 input:focus-visible + span {
   outline: 2px solid white;
@@ -114,4 +120,18 @@ main:has(#mask:checked) img {
 }
 main:has(#alpha:checked) img {
   filter: opacity(0.38);
+}
+img {
+  height: auto;
+}
+@media (max-width: 480px) {
+  .khung-anh {
+    padding: 14px;
+  }
+  .thanh-nut {
+    gap: 6px;
+  }
+  span {
+    padding: 10px;
+  }
 }
