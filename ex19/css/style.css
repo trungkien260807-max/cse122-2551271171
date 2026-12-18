@@ -1,3 +1,7 @@
+:root {
+  --primary: #c9a227;
+  --accent: #e07b00;
+}
 * {
   box-sizing: border-box;
 }
@@ -27,7 +31,7 @@ img {
 }
 h1 {
   font-size: 28px;
-  color: #c9a227;
+  color: var(--primary);
   text-shadow:
     1px 1px 0 #fff1ac,
     3px 3px 4px #63360060;
@@ -35,7 +39,7 @@ h1 {
   margin: 0 0 14px;
 }
 .noi-dung {
-  border: 2px dashed #e07b00;
+  border: 2px dashed var(--accent);
   border-radius: 8px;
   padding: 18px;
   text-align: justify;
@@ -57,4 +61,7 @@ strong {
     max-width: 400px;
     margin: auto;
   }
+}
+img {
+  height: auto;
 }
