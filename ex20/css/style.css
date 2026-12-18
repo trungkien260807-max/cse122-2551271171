@@ -1,0 +1,117 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+body {
+  background: #101417;
+  color: white;
+}
+svg {
+  position: absolute;
+}
+main {
+  max-width: 880px;
+  margin: auto;
+  padding: 24px 16px;
+}
+.khung-anh {
+  background: #1c2226;
+  border-radius: 12px;
+  padding: 22px;
+  max-width: 472px;
+  margin: 0 auto 24px;
+  text-align: center;
+}
+img {
+  max-width: 100%;
+  transition:
+    filter 0.4s,
+    transform 0.4s;
+}
+h1 {
+  margin: 16px 0 0;
+  font: italic 30px Arial;
+  background: linear-gradient(#fff7b3, #ffc400 55%, #aa6400);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+.thanh-nut {
+  display: flex;
+  gap: 9px;
+  max-width: 750px;
+  margin: auto;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+label {
+  position: relative;
+  cursor: pointer;
+}
+input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+span {
+  display: block;
+  padding: 9px 14px;
+  background: #242b30;
+  border: 1px solid #394348;
+  border-radius: 7px;
+  transition: background 0.2s;
+}
+input:checked + span {
+  background: #0d6efd;
+  border-color: #0d6efd;
+}
+input:focus-visible + span {
+  outline: 2px solid white;
+  outline-offset: 2px;
+}
+label:hover span {
+  border-color: #aacbff;
+}
+main:has(#gray:checked) img {
+  filter: grayscale(1);
+}
+main:has(#xray:checked) img {
+  filter: grayscale(1) invert(1) contrast(1.5);
+}
+main:has(#invert:checked) img {
+  filter: invert(1);
+}
+main:has(#flip-h:checked) img {
+  transform: scaleX(-1);
+}
+main:has(#flip-v:checked) img {
+  transform: scaleY(-1);
+}
+main:has(#glow:checked) img {
+  filter: drop-shadow(0 0 12px #ffda44);
+}
+main:has(#shadow:checked) img {
+  filter: drop-shadow(6px 6px 4px #000);
+}
+main:has(#bold-shadow:checked) img {
+  filter: drop-shadow(8px 8px 0 #ad214b) drop-shadow(4px 4px 0 #000);
+}
+main:has(#dropshadow:checked) img {
+  filter: drop-shadow(14px 12px 7px #5998dd);
+}
+main:has(#blur:checked) img {
+  filter: blur(4px);
+}
+main:has(#wave:checked) img {
+  filter: url("#song");
+}
+main:has(#mask:checked) img {
+  mask-image: radial-gradient(ellipse, #000 35%, transparent 71%);
+}
+main:has(#alpha:checked) img {
+  filter: opacity(0.38);
+}
