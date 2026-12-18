@@ -1,3 +1,9 @@
+:root {
+  --primary: #0d6efd;
+  --accent: #4ade80;
+  --background: #0b1120;
+  --surface: #25313f;
+}
 * {
   box-sizing: border-box;
 }
@@ -20,7 +26,7 @@ button {
   border: none;
 }
 body {
-  background: #0b1120;
+  background: var(--background);
 }
 .may-tinh {
   background: #111827;
@@ -32,7 +38,7 @@ body {
 }
 .man-hinh {
   background: #022c22;
-  color: #4ade80;
+  color: var(--accent);
   font-family: monospace;
   text-align: right;
   border-radius: 10px;
@@ -54,7 +60,7 @@ body {
   gap: 8px;
 }
 button {
-  background: #25313f;
+  background: var(--surface);
   color: white;
   font-size: 18px;
   border-radius: 8px;
@@ -67,7 +73,7 @@ button:active {
   transform: scale(0.96);
 }
 .operator {
-  background: #0d6efd;
+  background: var(--primary);
 }
 .clear {
   background: #dc2626;
@@ -77,4 +83,23 @@ button:active {
 }
 .zero {
   grid-column: span 2;
+}
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (max-width: 360px) {
+  body {
+    padding: 8px;
+  }
+  .may-tinh {
+    padding: 12px;
+  }
+  .ban-phim {
+    gap: 6px;
+  }
 }
