@@ -1,0 +1,96 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+:root {
+  --nen: #ffffff;
+  --chu: #0f172a;
+  --the: #f1f5f9;
+  --vien: #e2e8f0;
+  --nhan: #2563eb;
+}
+body.toi {
+  --nen: #0f172a;
+  --chu: #e2e8f0;
+  --the: #1e293b;
+  --vien: #334155;
+  --nhan: #60a5fa;
+}
+body {
+  background: var(--nen);
+  color: var(--chu);
+}
+body,
+article,
+h2,
+button {
+  transition:
+    background-color 0.35s,
+    color 0.35s,
+    border-color 0.35s;
+}
+main {
+  max-width: 940px;
+  margin: auto;
+  padding: 28px 18px;
+}
+.thanh-dau {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+h1 {
+  font-size: 25px;
+  margin: 0;
+}
+.cong-gat {
+  width: 64px;
+  height: 32px;
+  flex: none;
+  background: #64748b;
+  border: 0;
+  border-radius: 32px;
+  padding: 4px;
+  cursor: pointer;
+}
+.cong-gat::before {
+  content: "";
+  display: block;
+  background: white;
+  border-radius: 50%;
+  width: 24px;
+  height: 24px;
+  transition: transform 0.3s;
+}
+.toi .cong-gat {
+  background: var(--nhan);
+}
+.toi .cong-gat::before {
+  transform: translateX(32px);
+}
+article {
+  background: var(--the);
+  border: 1px solid var(--vien);
+  padding: 17px 20px;
+  margin: 14px 0;
+  border-radius: 12px;
+}
+h2 {
+  font-size: 17px;
+  color: var(--nhan);
+  margin: 0 0 10px;
+}
+p {
+  margin: 0;
+  line-height: 1.5;
+  font-size: 15px;
+}
+footer {
+  font-size: 14px;
+  opacity: 0.85;
+}
