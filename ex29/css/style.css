@@ -1,0 +1,28 @@
+.table {
+  white-space: nowrap;
+}
+@media (max-width: 420px) {
+  .card-body {
+    padding: 1rem;
+  }
+  .pagination .page-link {
+    padding-inline: 0.55rem;
+  }
+}
+:focus-visible {
+  outline: 3px solid #164cb5;
+  outline-offset: 3px;
+}
+[data-bs-theme="dark"] :focus-visible,
+.bg-inverse :focus-visible {
+  outline-color: white;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
