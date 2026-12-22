@@ -1,0 +1,63 @@
+.sidebar {
+  width: 230px;
+}
+.sidebar .nav-link:not(.active) {
+  --bs-fg-opacity: 0.78;
+}
+.sidebar .nav-link:hover,
+.sidebar .nav-link:focus-visible {
+  --bs-fg-opacity: 1;
+}
+main {
+  min-width: 0;
+}
+.progress {
+  --bs-progress-height: 6px;
+  height: 6px;
+}
+.card-header {
+  font-size: 1rem;
+}
+.list-group-item {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 767.98px) {
+  .sidebar {
+    width: 100%;
+  }
+  .row.min-vh-100 {
+    display: block;
+  }
+  main.col {
+    width: 100%;
+    padding: 1rem;
+  }
+}
+@media (min-width: 768px) and (max-width: 940px) {
+  .sidebar {
+    width: 190px;
+  }
+  .card-body {
+    padding: 0.75rem;
+  }
+  .card-body .text-sm {
+    font-size: 0.8rem;
+  }
+}
+:focus-visible {
+  outline: 3px solid #164cb5;
+  outline-offset: 3px;
+}
+[data-bs-theme="dark"] :focus-visible,
+.bg-inverse :focus-visible {
+  outline-color: white;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
