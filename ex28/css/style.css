@@ -8,6 +8,7 @@
 .caption {
   width: max-content;
   max-width: 95%;
+  bottom: 0.75rem;
   text-shadow: 0 1px 3px #000;
 }
 .carousel-indicators {
@@ -26,10 +27,6 @@
 :focus-visible {
   outline: 3px solid #164cb5;
   outline-offset: 3px;
-}
-[data-bs-theme="dark"] :focus-visible,
-.bg-inverse :focus-visible {
-  outline-color: white;
 }
 @media (prefers-reduced-motion: reduce) {
   *,

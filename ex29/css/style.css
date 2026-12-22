@@ -13,10 +13,6 @@
   outline: 3px solid #164cb5;
   outline-offset: 3px;
 }
-[data-bs-theme="dark"] :focus-visible,
-.bg-inverse :focus-visible {
-  outline-color: white;
-}
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

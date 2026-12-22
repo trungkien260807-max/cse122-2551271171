@@ -10,7 +10,7 @@
   outline-offset: 3px;
 }
 [data-bs-theme="dark"] :focus-visible,
-.bg-inverse :focus-visible {
+footer :focus-visible {
   outline-color: white;
 }
 @media (prefers-reduced-motion: reduce) {
