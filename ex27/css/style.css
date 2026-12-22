@@ -1,0 +1,24 @@
+.card-img-top {
+  height: 175px;
+  object-fit: cover;
+}
+.accordion-header {
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 3px solid #164cb5;
+  outline-offset: 3px;
+}
+[data-bs-theme="dark"] :focus-visible,
+.bg-inverse :focus-visible {
+  outline-color: white;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
