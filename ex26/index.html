@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Đăng ký Câu lạc bộ Lập trình Web · CSE.TLU</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="bg-1 py-7">
+    <main class="container">
+      <section class="card club-card shadow-sm mx-auto" aria-labelledby="title">
+        <h1 id="title" class="card-header bg-success fg-contrast-success fw-bold fs-lg mb-0">
+          Đăng ký Câu lạc bộ Lập trình Web
+        </h1>
+        <div class="card-body p-7">
+          <form id="frmCLB" class="row g-5" data-bs-validate="invalid">
+            <div class="md:col-6 form-field">
+              <label class="form-label fw-semibold" for="hoTen">Họ và tên</label>
+              <input
+                class="form-control"
+                type="text"
+                name="hoTen"
+                id="hoTen"
+                placeholder="Nguyễn Văn A"
+                autocomplete="name"
+                required
+                pattern=".*\S.*"
+                title="Vui lòng nhập họ và tên"
+              />
+            </div>
+            <div class="md:col-6 form-field">
+              <label class="form-label fw-semibold" for="maSV">Mã sinh viên</label>
+              <input
+                class="form-control"
+                type="text"
+                name="maSV"
+                id="maSV"
+                placeholder="2251172001"
+                autocomplete="off"
+                required
+                pattern=".*\S.*"
+                title="Vui lòng nhập mã sinh viên"
+              />
+            </div>
+            <div class="md:col-6 form-field">
+              <label class="form-label fw-semibold" for="email">Email</label>
+              <input
+                class="form-control"
+                type="email"
+                name="email"
+                id="email"
+                placeholder="sv@tlu.edu.vn"
+                autocomplete="email"
+                required
+              />
+            </div>
+            <div class="md:col-6 form-field">
+              <label class="form-label fw-semibold" for="lop">Lớp</label>
+              <select class="form-control" name="lop" id="lop">
+                <option>64KTPM1</option>
+                <option>64KTPM2</option>
+                <option>64CNTT1</option>
+                <option>64CNTT2</option>
+              </select>
+            </div>
+            <fieldset class="col-12 form-group">
+              <legend class="form-label fs-base fw-semibold">Kỹ năng yêu thích</legend>
+              <div class="d-flex flex-wrap gap-7">
+                <div class="form-field">
+                  <input
+                    class="radio"
+                    name="kn"
+                    id="skill-0"
+                    value="HTML5 / CSS3"
+                    type="radio"
+                    checked
+                  />
+                  <label for="skill-0">HTML5 / CSS3</label>
+                </div>
+                <div class="form-field">
+                  <input class="radio" name="kn" id="skill-1" value="JavaScript" type="radio" />
+                  <label for="skill-1">JavaScript</label>
+                </div>
+                <div class="form-field">
+                  <input class="radio" name="kn" id="skill-2" value="Bootstrap 6" type="radio" />
+                  <label for="skill-2">Bootstrap 6</label>
+                </div>
+              </div>
+            </fieldset>
+            <div class="col-12 form-field">
+              <label class="form-label fw-semibold" for="goal">Mục tiêu tham gia</label>
+              <textarea
+                class="form-control"
+                id="goal"
+                name="goal"
+                rows="3"
+                placeholder="Giới thiệu ngắn gọn về bản thân..."
+              ></textarea>
+            </div>
+            <div class="col-12 form-field">
+              <input
+                class="check"
+                type="checkbox"
+                id="commitment"
+                name="commitment"
+                checked
+                required
+              />
+              <label for="commitment">Tôi cam kết tham gia đầy đủ các buổi sinh hoạt CLB</label>
+            </div>
+            <div class="col-12 text-end">
+              <button class="btn-solid theme-secondary me-3" type="reset">Nhập lại</button>
+              <button class="btn-solid theme-success" type="submit">Đăng ký ngay</button>
+            </div>
+          </form>
+          <div id="ketQua" class="alert theme-success mt-5 mb-0 d-none" role="alert"></div>
+        </div>
+      </section>
+    </main>
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+    ></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
