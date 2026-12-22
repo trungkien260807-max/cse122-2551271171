@@ -1,0 +1,6 @@
+{
+  "name": "cse122-2551271171",
+  "private": true,
+  "description": "Bài tập phát triển ứng dụng Web cơ bản của Vũ Trung Kiên",
+  "scripts": { "test": "node scripts/check.mjs" }
+}
